@@ -55,7 +55,7 @@ void main() {
 
     final firstPlayer = controller.currentRevealPlayer!;
     expect(find.text(firstPlayer.name.toUpperCase()), findsOneWidget);
-    expect(find.text('SLIDE UP TO REVEAL'), findsOneWidget);
+    expect(find.text('TAP OR SLIDE UP TO REVEAL'), findsOneWidget);
 
     await tester.drag(
       find.byKey(const Key('slide-to-reveal-cover')),
@@ -70,6 +70,10 @@ void main() {
     expect(find.text(controller.currentRound!.secretWord), findsNothing);
     expect(controller.currentRevealPlayer!.id, isNot(firstPlayer.id));
     expect(find.byKey(const Key('slide-to-reveal-cover')), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('slide-to-reveal-cover')));
+    await tester.pumpAndSettle();
+    expect(controller.payloadVisible, isTrue);
   });
 
   testWidgets('duplicate player names show an actionable validation message', (

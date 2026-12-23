@@ -53,7 +53,7 @@ A returning group should spend more time playing than configuring.
 - Optional imposter hint mode
 - Random imposters
 - Random starting player
-- Randomized phone-pass order
+- Phone-pass order follows the player setup list
 - Private reveal flow
 - Result reveal
 - Play Again
@@ -115,7 +115,7 @@ during setup.
 
 The setup list is a user-managed list.
 
-The reveal/pass order should be randomized separately unless a specific setting later requests otherwise.
+The reveal/pass order follows the user-managed player list.
 
 ---
 
@@ -193,7 +193,7 @@ At round creation:
 2. Select a usable word.
 3. Select unique imposters.
 4. Select starting player.
-5. Create a phone-pass order.
+5. Use the player setup order for the phone pass.
 6. Generate the round state.
 7. Begin private reveal flow.
 
@@ -250,7 +250,7 @@ The result screen must not expose more information than intended.
 - generate a fresh word;
 - generate fresh imposters;
 - generate a fresh starting player;
-- generate a fresh phone-pass order;
+- use the retained player order for the phone pass;
 - reset all reveal UI state.
 
 "New Game" should return to setup and allow the user to change players/settings.

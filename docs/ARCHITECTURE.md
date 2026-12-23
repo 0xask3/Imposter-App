@@ -204,7 +204,7 @@ Result → Revealing     invalid unless a new round is created
 
 ---
 
-For the private reveal flow, `SetupController` owns the randomized phone-order
+For the private reveal flow, `SetupController` owns the phone-order
 cursor, identity confirmation, and whether the current payload may be rendered.
 The presentation layer receives no payload before the reveal action; Hide & Pass
 clears visibility before advancing the cursor. The reveal route blocks system

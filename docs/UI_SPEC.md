@@ -127,15 +127,15 @@ Do not allow Start Game to produce an unplayable round.
 ## 6. Named reveal screen
 
 This screen identifies the next player and places their assignment beneath a
-covering card. The player slides the card upward to reveal the assignment; the
-separate "I'm [name]" and Reveal buttons are omitted.
+covering card. The player can tap the card or slide it upward to reveal the
+assignment; the separate "I'm [name]" and Reveal buttons are omitted.
 
 Example:
 
 ```text
             ALEX
 
-     [ SLIDE UP TO REVEAL ]
+     [ TAP OR SLIDE UP TO REVEAL ]
 ```
 
 The player name must be clear before and during reveal.
@@ -146,8 +146,8 @@ Do not reveal role or word on this screen.
 
 ## 7. Deliberate reveal
 
-The next player's name appears with their covered assignment. Sliding the cover
-up reveals the information after the phone has been passed to them.
+The next player's name appears with their covered assignment. Tapping the cover
+or sliding it up reveals the information after the phone has been passed to them.
 
 ---
 
@@ -160,7 +160,7 @@ Before reveal:
 ```text
 YOUR ASSIGNMENT
 
-     [ SLIDE UP TO REVEAL ]
+     [ TAP OR SLIDE UP TO REVEAL ]
 ```
 
 After reveal:

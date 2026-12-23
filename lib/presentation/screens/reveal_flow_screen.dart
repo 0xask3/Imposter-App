@@ -294,10 +294,11 @@ final class _RevealFlowScreenState extends State<RevealFlowScreen>
                   animation: _coverController,
                   child: Semantics(
                     button: true,
-                    label: 'Slide up to reveal assignment',
+                    label: 'Tap or slide up to reveal assignment',
                     onTap: _openAssignment,
                     child: GestureDetector(
                       key: const Key('slide-to-reveal-cover'),
+                      behavior: HitTestBehavior.opaque,
                       onTap: _openAssignment,
                       onVerticalDragUpdate: _dragRevealCover,
                       onVerticalDragEnd: _finishRevealCover,
@@ -327,7 +328,7 @@ final class _RevealFlowScreenState extends State<RevealFlowScreen>
                               const Icon(Icons.lock_outline, size: 30),
                               const SizedBox(height: 8),
                               Text(
-                                'SLIDE UP TO REVEAL',
+                                'TAP OR SLIDE UP TO REVEAL',
                                 style: Theme.of(context).textTheme.labelLarge
                                     ?.copyWith(fontWeight: FontWeight.bold),
                               ),

@@ -105,7 +105,7 @@ final class RoundGenerator {
     final playerIds = players.map((player) => player.id).toList();
     final imposterIds = _selectImposters(playerIds, settings.imposterCount);
     final startingPlayerId = playerIds[random.nextInt(playerIds.length)];
-    final phoneOrder = _shuffle(playerIds);
+    final phoneOrder = List<String>.unmodifiable(playerIds);
 
     try {
       await wordHistory.recordWord(selectedWord.id, limit: recentWordWindow);
@@ -143,14 +143,4 @@ final class RoundGenerator {
     return Set.unmodifiable(candidates.take(count));
   }
 
-  List<String> _shuffle(List<String> values) {
-    final shuffled = List<String>.of(values);
-    for (var index = shuffled.length - 1; index > 0; index--) {
-      final swapIndex = random.nextInt(index + 1);
-      final value = shuffled[index];
-      shuffled[index] = shuffled[swapIndex];
-      shuffled[swapIndex] = value;
-    }
-    return List.unmodifiable(shuffled);
-  }
 }

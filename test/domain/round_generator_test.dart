@@ -97,6 +97,7 @@ void main() {
           contains(round.startingPlayerId),
         );
         expect(round.phoneOrder, hasLength(players.length));
+        expect(round.phoneOrder, players.map((player) => player.id));
         expect(
           round.phoneOrder.toSet(),
           players.map((player) => player.id).toSet(),

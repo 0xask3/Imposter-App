@@ -168,16 +168,16 @@ Once chosen, the starting player remains fixed for the round.
 
 ## 9. Phone-pass order
 
-The app should create a randomized order containing every player exactly once.
+The app should use the player setup order, containing every player exactly once.
 
-This order is independent of:
+This order follows the user-managed setup list and is independent of:
 
 - imposter selection;
 - starting player selection.
 
 The starting player does not need to be first in the reveal order.
 
-The purpose of the randomized phone-pass order is to avoid a predictable relationship between setup order and reveal order.
+Players can change the pass order by reordering the setup list.
 
 ---
 

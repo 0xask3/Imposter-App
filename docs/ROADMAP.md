@@ -116,7 +116,8 @@ Acceptance:
 Implementation note: the generated starting player is shown after a separate
 reveal action, discussion asks the group to vote manually, and results appear
 when the group selects Reveal Result. Play Again preserves the setup and
-generates a fresh round; New Game keeps the player list and returns to setup.
+generates a fresh round using the current player-list order; New Game keeps the
+player list and returns to setup.
 On Android, results are hidden again after app interruption and protected from
 screenshots/task previews.
 
